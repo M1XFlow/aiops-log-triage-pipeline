@@ -1,0 +1,15 @@
+{
+  "total_denied_ips": 2,
+  "all_counts": {
+    "203.0.113.45": 4,
+    "198.51.100.7": 1
+  },
+  "alerts": [
+    {
+      "source_ip": "203.0.113.45",
+      "deny_count": 4,
+      "severity": "HIGH",
+      "reason": "Repeated DENY events (4 >= 3)"
+    }
+  ]
+}
